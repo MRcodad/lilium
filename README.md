@@ -2,6 +2,8 @@
 
 An interactive 3D lily artwork made with JavaScript and WebGL. Thousands of points form the petals, stems, leaves, and fine details, with gentle motion and pointer-controlled viewing.
 
+🌸 **[Open the live demo](https://mrcodad.github.io/lilium/)**
+
 ## Preview
 
 ![MR CODAD project preview](images/preview.png)
@@ -17,6 +19,8 @@ An interactive 3D lily artwork made with JavaScript and WebGL. Thousands of poin
 ## Run locally
 
 Open `index.html` in a modern browser with WebGL support. The project is a static site and can also be hosted directly with GitHub Pages.
+
+Live site: **https://mrcodad.github.io/lilium/**
 
 ## Publish with GitHub Pages
 
